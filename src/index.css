@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.background-img{
+  background-image: url(./assets/background.svg);
+  background-size: cover;
+  background-position: center;
+  height: 779px;
+  background-repeat: no-repeat;
+   display: flex;
+   align-items: center;
+}
+.background-img h1{
+  color: #2F2E2E;
+font-family: "Playfair Display";
+font-size: 51px;
+font-style: normal;
+font-weight: 900;
+line-height: normal;
+padding-bottom: 10px;
+}
+.background-img p{
+  color: #2F2E2E;
+font-family: Inter;
+font-size: 32px;
+font-style: normal;
+font-weight: 200;
+line-height: normal;
+}
+.ok{
+  color: #2F2E2E;
+text-align: center;
+font-family: "Playfair Display";
+font-size: 51px;
+font-style: normal;
+font-weight: 900;
+line-height: normal;
+margin-top: 15px;
+}
+.project-p p{
+  color: #2F2E2E;
+text-align: center;
+font-family: "Inter";
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+padding: 15px 0px;
+margin-right: 120px;
+}
+
+.testimonial{
+  color: #000;
+text-align: center;
+font-family: "Playfair Display";
+font-size: 51px;
+font-style: normal;
+font-weight: 900;
+line-height: normal;
+margin-bottom: 60px;
+}
+.hello{
+  margin-left: 10px;
+}
+.hello h2{
+  
+  color: #2F2E2E;
+font-family: "Playfair Display";
+font-size: 28px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+margin-bottom: 10px;
+}
+.hello p{
+  color: #2F2E2E;
+font-family: "Inter";
+font-size: 17px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
